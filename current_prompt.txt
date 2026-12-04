@@ -1,2 +1,2 @@
-Prompt: An innocent is killed.
-Timestamp: 2026-11-27T13:17:50.131911Z
+Prompt: You sneeze and swap bodies with someone nearby.
+Timestamp: 2026-12-04T13:17:49.742548Z
